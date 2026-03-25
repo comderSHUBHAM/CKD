@@ -1,0 +1,285 @@
+{
+  "testTimestamp": 1768532865416,
+  "connectivityState": 6,
+  "errors": [],
+  "signallingReport": {
+    "isConnected": true,
+    "isInitConnected": true,
+    "websocketUrl": "wss://prod-in3.100ms.live/v2/ws"
+  },
+  "mediaServerReport": {
+    "stats": {
+      "combined": {
+        "roundTripTime": 49.69,
+        "packetsReceived": 4,
+        "packetsLost": 0,
+        "bytesSent": 248095,
+        "bytesReceived": 536,
+        "bitrateSent": 122278.53625938676,
+        "bitrateReceived": -1806.0213230401441,
+        "jitter": 0
+      },
+      "audio": {
+        "roundTripTime": 49.69,
+        "packetsReceived": 4,
+        "packetsLost": 0,
+        "bytesReceived": 111,
+        "bitrateSent": 10406.202159228778,
+        "bitrateReceived": null,
+        "bytesSent": 23479,
+        "jitter": 0
+      },
+      "video": {
+        "roundTripTime": 49.69,
+        "packetsLost": 0,
+        "bytesReceived": 0,
+        "packetsReceived": 0,
+        "bitrateSent": 71994.48310693202,
+        "bitrateReceived": null,
+        "bytesSent": 156037,
+        "jitter": 0
+      }
+    },
+    "connectionQualityScore": null,
+    "isPublishICEConnected": true,
+    "isSubscribeICEConnected": true,
+    "publishIceCandidatesGathered": [
+      {
+        "candidate": "candidate:3658764429 1 udp 2122260223 192.168.56.1 57623 typ host generation 0 ufrag kuzO network-id 4",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "kuzO"
+      },
+      {
+        "candidate": "candidate:2327991661 1 udp 2122063615 192.168.29.222 57624 typ host generation 0 ufrag kuzO network-id 1 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "kuzO"
+      },
+      {
+        "candidate": "candidate:1181778499 1 udp 2122197247 2405:201:a00e:61db:9eb3:c5f3:51b1:1392 57625 typ host generation 0 ufrag kuzO network-id 2 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "kuzO"
+      },
+      {
+        "candidate": "candidate:3925375919 1 udp 2122131711 2405:201:a00e:61db:d95d:b542:465f:5cf3 57626 typ host generation 0 ufrag kuzO network-id 3 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "kuzO"
+      },
+      {
+        "candidate": "candidate:2765861397 1 tcp 1518280447 192.168.56.1 9 typ host tcptype active generation 0 ufrag kuzO network-id 4",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "kuzO"
+      },
+      {
+        "candidate": "candidate:4094539765 1 tcp 1518083839 192.168.29.222 9 typ host tcptype active generation 0 ufrag kuzO network-id 1 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "kuzO"
+      },
+      {
+        "candidate": "candidate:952066267 1 tcp 1518217471 2405:201:a00e:61db:9eb3:c5f3:51b1:1392 9 typ host tcptype active generation 0 ufrag kuzO network-id 2 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "kuzO"
+      },
+      {
+        "candidate": "candidate:2537003319 1 tcp 1518151935 2405:201:a00e:61db:d95d:b542:465f:5cf3 9 typ host tcptype active generation 0 ufrag kuzO network-id 3 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "kuzO"
+      },
+      {
+        "candidate": "candidate:1259078183 1 udp 1685855999 49.37.114.79 57624 typ srflx raddr 192.168.29.222 rport 57624 generation 0 ufrag kuzO network-id 1 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "kuzO"
+      },
+      {
+        "candidate": "candidate:1259078183 1 udp 1685855999 49.37.114.79 10892 typ srflx raddr 192.168.29.222 rport 57624 generation 0 ufrag kuzO network-id 1 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "kuzO"
+      },
+      {
+        "candidate": "candidate:268023873 1 udp 41689343 35.207.209.133 63210 typ relay raddr 49.37.114.79 rport 57624 generation 0 ufrag kuzO network-id 1 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "kuzO"
+      },
+      {
+        "candidate": "candidate:268023873 1 udp 41689855 35.207.209.133 61088 typ relay raddr 49.37.114.79 rport 10892 generation 0 ufrag kuzO network-id 1 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "kuzO"
+      },
+      {
+        "candidate": "candidate:1899387609 1 udp 24912383 35.207.209.133 59870 typ relay raddr 49.37.114.79 rport 58400 generation 0 ufrag kuzO network-id 1 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "kuzO"
+      },
+      {
+        "candidate": "candidate:2458556477 1 udp 8134655 35.207.209.133 60454 typ relay raddr 49.37.114.79 rport 49671 generation 0 ufrag kuzO network-id 1 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "kuzO"
+      }
+    ],
+    "subscribeIceCandidatesGathered": [
+      {
+        "candidate": "candidate:3939420377 1 udp 2122260223 192.168.56.1 51861 typ host generation 0 ufrag ayl/ network-id 4",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "ayl/"
+      },
+      {
+        "candidate": "candidate:3122187577 1 udp 2122063615 192.168.29.222 51862 typ host generation 0 ufrag ayl/ network-id 1 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "ayl/"
+      },
+      {
+        "candidate": "candidate:1990859287 1 udp 2122197247 2405:201:a00e:61db:9eb3:c5f3:51b1:1392 51863 typ host generation 0 ufrag ayl/ network-id 2 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "ayl/"
+      },
+      {
+        "candidate": "candidate:3642942459 1 udp 2122131711 2405:201:a00e:61db:d95d:b542:465f:5cf3 51864 typ host generation 0 ufrag ayl/ network-id 3 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "ayl/"
+      },
+      {
+        "candidate": "candidate:2077661811 1 udp 1685855999 49.37.114.79 58386 typ srflx raddr 192.168.29.222 rport 51862 generation 0 ufrag ayl/ network-id 1 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "ayl/"
+      },
+      {
+        "candidate": "candidate:2077661811 1 udp 1685855999 49.37.114.79 51862 typ srflx raddr 192.168.29.222 rport 51862 generation 0 ufrag ayl/ network-id 1 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "ayl/"
+      },
+      {
+        "candidate": "candidate:2483104321 1 tcp 1518280447 192.168.56.1 9 typ host tcptype active generation 0 ufrag ayl/ network-id 4",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "ayl/"
+      },
+      {
+        "candidate": "candidate:3302436769 1 tcp 1518083839 192.168.29.222 9 typ host tcptype active generation 0 ufrag ayl/ network-id 1 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "ayl/"
+      },
+      {
+        "candidate": "candidate:140900495 1 tcp 1518217471 2405:201:a00e:61db:9eb3:c5f3:51b1:1392 9 typ host tcptype active generation 0 ufrag ayl/ network-id 2 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "ayl/"
+      },
+      {
+        "candidate": "candidate:2817327459 1 tcp 1518151935 2405:201:a00e:61db:d95d:b542:465f:5cf3 9 typ host tcptype active generation 0 ufrag ayl/ network-id 3 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "ayl/"
+      },
+      {
+        "candidate": "candidate:1059266581 1 udp 41689855 35.207.209.133 53313 typ relay raddr 49.37.114.79 rport 58386 generation 0 ufrag ayl/ network-id 1 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "ayl/"
+      },
+      {
+        "candidate": "candidate:3939420377 1 udp 2122260223 192.168.56.1 57628 typ host generation 1 ufrag 2tTY network-id 4",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "2tTY"
+      },
+      {
+        "candidate": "candidate:3122187577 1 udp 2122063615 192.168.29.222 57629 typ host generation 1 ufrag 2tTY network-id 1 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "2tTY"
+      },
+      {
+        "candidate": "candidate:1990859287 1 udp 2122197247 2405:201:a00e:61db:9eb3:c5f3:51b1:1392 57630 typ host generation 1 ufrag 2tTY network-id 2 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "2tTY"
+      },
+      {
+        "candidate": "candidate:3642942459 1 udp 2122131711 2405:201:a00e:61db:d95d:b542:465f:5cf3 57631 typ host generation 1 ufrag 2tTY network-id 3 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "2tTY"
+      },
+      {
+        "candidate": "candidate:2077661811 1 udp 1685855999 49.37.114.79 57629 typ srflx raddr 192.168.29.222 rport 57629 generation 1 ufrag 2tTY network-id 1 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "2tTY"
+      },
+      {
+        "candidate": "candidate:2077661811 1 udp 1685855999 49.37.114.79 22531 typ srflx raddr 192.168.29.222 rport 57629 generation 1 ufrag 2tTY network-id 1 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "2tTY"
+      },
+      {
+        "candidate": "candidate:2483104321 1 tcp 1518280447 192.168.56.1 9 typ host tcptype active generation 1 ufrag 2tTY network-id 4",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "2tTY"
+      },
+      {
+        "candidate": "candidate:3302436769 1 tcp 1518083839 192.168.29.222 9 typ host tcptype active generation 1 ufrag 2tTY network-id 1 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "2tTY"
+      },
+      {
+        "candidate": "candidate:140900495 1 tcp 1518217471 2405:201:a00e:61db:9eb3:c5f3:51b1:1392 9 typ host tcptype active generation 1 ufrag 2tTY network-id 2 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "2tTY"
+      },
+      {
+        "candidate": "candidate:2817327459 1 tcp 1518151935 2405:201:a00e:61db:d95d:b542:465f:5cf3 9 typ host tcptype active generation 1 ufrag 2tTY network-id 3 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "2tTY"
+      },
+      {
+        "candidate": "candidate:1059266581 1 udp 41689343 35.207.209.133 65117 typ relay raddr 49.37.114.79 rport 57629 generation 1 ufrag 2tTY network-id 1 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "2tTY"
+      },
+      {
+        "candidate": "candidate:1059266581 1 udp 41689855 35.207.209.133 64717 typ relay raddr 49.37.114.79 rport 22531 generation 1 ufrag 2tTY network-id 1 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "2tTY"
+      },
+      {
+        "candidate": "candidate:1106035341 1 udp 24912383 35.207.209.133 49181 typ relay raddr 49.37.114.79 rport 55622 generation 1 ufrag 2tTY network-id 1 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "2tTY"
+      },
+      {
+        "candidate": "candidate:2723151977 1 udp 8134655 35.207.209.133 55861 typ relay raddr 49.37.114.79 rport 63282 generation 1 ufrag 2tTY network-id 1 network-cost 10",
+        "sdpMid": "0",
+        "sdpMLineIndex": 0,
+        "usernameFragment": "2tTY"
+      }
+    ]
+  }
+}
